@@ -1,0 +1,33 @@
+/* English Center Management System - custom Tabler theme */
+:root { --ec-primary:#206bc4; --ec-primary-dark:#1a5da8; --ec-sidebar:#0f2747; }
+body { font-family:'Inter',sans-serif; background:#f5f7fb; }
+.navbar-vertical.navbar-dark { background:var(--ec-sidebar); width:260px; }
+.navbar-vertical.navbar-dark .navbar-brand { padding:1.15rem 1.25rem; }
+.brand-link { display:flex; align-items:center; gap:.75rem; color:#fff!important; text-decoration:none; }
+.brand-mark { width:43px; height:43px; border-radius:12px; display:grid; place-items:center; background:linear-gradient(135deg,#3c91ee,#206bc4); font-size:23px; box-shadow:0 6px 16px rgba(32,107,196,.35); }
+.brand-text { font-size:15px; line-height:1.15; font-weight:700; text-transform:none; }
+.brand-text small { color:#a9c3e6; font-size:9px; letter-spacing:.4px; }
+.navbar-vertical .navbar-nav .nav-link { color:#b9c7d8; border-radius:8px; margin:.12rem .65rem; padding:.68rem .8rem; }
+.navbar-vertical .navbar-nav .nav-link.active { color:#fff; background:linear-gradient(90deg,rgba(60,145,238,.9),rgba(32,107,196,.75)); box-shadow:0 4px 12px rgba(32,107,196,.25); }
+.navbar-vertical .navbar-nav .nav-link:hover { color:#fff; background:rgba(255,255,255,.07); }
+.navbar-vertical .nav-link-icon { width:22px; margin-right:.35rem; }
+.page { min-height:100vh; }
+.page-wrapper { margin-left:260px; transition:.25s ease; }
+.page-wrapper.sidebar-collapsed { margin-left:76px; }
+.navbar-vertical.sidebar-collapsed { width:76px; }
+.sidebar-collapsed .brand-text,.sidebar-collapsed .nav-link span,.sidebar-collapsed .navbar-brand { overflow:hidden; }
+.sidebar-collapsed .brand-link { justify-content:center; }.sidebar-collapsed .brand-text { display:none; }.sidebar-collapsed .navbar-nav .nav-link { justify-content:center; padding:.75rem; }.sidebar-collapsed .nav-link-icon { margin:0; }
+#topbar { height:68px; box-shadow:0 1px 0 rgba(24,36,51,.08); }
+.search-box { width:280px; }.notification-btn { position:relative; }.status-dot { position:absolute; width:7px;height:7px;border-radius:50%;background:#d63939;right:8px;top:8px;border:1.5px solid #fff; }
+.page-body { padding-top:1.5rem; min-height:calc(100vh - 125px); }
+.page-header { margin-bottom:1.25rem; }.page-title { font-size:1.35rem; font-weight:700; }.page-pretitle { color:#667085; font-size:.75rem; text-transform:uppercase; }
+.card { border:0; border-radius:12px; box-shadow:0 1px 3px rgba(16,24,40,.06),0 1px 2px rgba(16,24,40,.04); }
+.card-stat { overflow:hidden; }.card-stat .icon-wrap { width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:23px; }
+.bg-blue-lt { background:#edf5ff!important;color:#206bc4!important; }.bg-green-lt { background:#effaf3!important;color:#2fb344!important; }.bg-orange-lt { background:#fff7e8!important;color:#f76707!important; }.bg-purple-lt { background:#f4efff!important;color:#7048e8!important; }
+.table thead th { background:#f8fafc; color:#667085; font-size:.75rem; text-transform:uppercase; letter-spacing:.35px; border-bottom-width:1px; }.table td { vertical-align:middle; }.avatar-xs { width:28px;height:28px;border-radius:50%;object-fit:cover; }.action-btn { width:30px;height:30px;padding:0;display:inline-grid;place-items:center; }
+.filter-bar { background:#fff;border-radius:10px;padding:.8rem;margin-bottom:1rem; }.pagination-mini .page-link { padding:.35rem .65rem; }
+.chart-container { height:280px; }.chart-container-sm { height:220px; }
+.schedule-grid { min-width:780px; }.schedule-cell { height:76px; }.schedule-event { border-radius:7px;padding:.45rem;font-size:.72rem;border-left:3px solid #206bc4;background:#edf5ff; }
+.attendance-toggle .btn-check:checked + .btn-success { background:#2fb344;border-color:#2fb344; }.attendance-toggle .btn-check:checked + .btn-danger { background:#d63939;border-color:#d63939; }.attendance-toggle .btn-check:checked + .btn-warning { background:#f76707;border-color:#f76707;color:#fff; }.attendance-toggle .btn-check:checked + .btn-secondary { background:#667085;border-color:#667085; }
+@media(max-width:991.98px){.navbar-vertical.navbar-dark{width:0}.navbar-vertical.navbar-dark .navbar-brand{display:none}.navbar-vertical.navbar-dark.show{width:260px}.page-wrapper{margin-left:0!important}.search-box{width:220px}.navbar-toggler{display:block!important}}
+@media(max-width:575.98px){.search-box{width:150px}.page-body{padding-top:1rem}.table-responsive{border-radius:8px}}
