@@ -1,32 +1,27 @@
 # English Center Management System
 
-Giao diện quản trị frontend cho đồ án quản lý trung tâm Anh ngữ. Dự án sử dụng Tabler Admin, Bootstrap 5, Chart.js và dữ liệu mẫu trên trình duyệt.
+Frontend quản lý trung tâm Anh ngữ bằng tiếng Việt, dùng Tabler UI, Bootstrap 5, Chart.js và JavaScript thuần. Giao diện responsive cho desktop và điện thoại.
 
 ## Chạy website
 
-1. Mở thư mục dự án bằng VS Code.
-2. Chạy Live Server hoặc terminal:
-   ```bash
-   python -m http.server 8000
-   ```
-3. Truy cập `http://localhost:8000`.
+**Cách nhanh:** mở `index.html` trong trình duyệt (cần có kết nối Internet để tải Tabler, Bootstrap, biểu tượng và biểu đồ từ CDN).
 
-Không cần cài đặt backend cho phiên bản frontend hiện tại.
+**Khuyến nghị:** mở thư mục bằng VS Code, chạy Live Server; hoặc dùng terminal tại thư mục dự án:
 
-## Các trang
+```bash
+python -m http.server 8000
+```
 
-- Tổng quan
-- Học viên
-- Giáo viên
-- Khóa học
-- Lớp học
-- Phòng học
-- Lịch học
-- Đăng ký khóa học
-- Học phí
-- Điểm danh
-- Kết quả học tập
-- Báo cáo thống kê
-- Tài khoản
+Sau đó mở <http://localhost:8000>.
 
-Dữ liệu CRUD chỉ lưu trong phiên làm việc JavaScript. Khi tải lại trang, dữ liệu sẽ quay về dữ liệu mẫu.
+## Trang chức năng
+
+Dashboard, học viên, giáo viên, khóa học, lớp học, phòng học, lịch học, đăng ký học, học phí, điểm danh, kết quả học tập, báo cáo và tài khoản.
+
+Các bảng có tìm kiếm, lọc, phân trang, xem chi tiết, thêm, sửa và xóa xác nhận. Dữ liệu demo được lưu vào `localStorage` của trình duyệt và vẫn giữ sau khi tải lại trang. Đây là frontend demo; chưa có backend, xác thực thực tế hoặc đồng bộ dữ liệu giữa các thiết bị.
+
+## Lưu ý
+
+- Nút xuất dữ liệu trong các trang quản lý tải CSV có mã hóa UTF-8.
+- Dữ liệu mẫu có thể được xóa khỏi trình duyệt bằng cách xóa dữ liệu trang web/localStorage.
+- Để kết nối backend và phân quyền đăng nhập thật, cần bổ sung API và cơ sở dữ liệu ở giai đoạn tiếp theo.
